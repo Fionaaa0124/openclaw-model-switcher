@@ -1,0 +1,7 @@
+#!/bin/bash
+# 一键切换 OpenClaw 模型
+# 用法: switch-model [模型名]
+# 不加参数列出所有可用模型
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+node "${SCRIPT_DIR}/switch-model.js" "$@"
